@@ -1,0 +1,5 @@
+{
+  "name": "Token Panther - ERC-20 Transfer Viewer",
+  "description": "A web application to view recent ERC-20 token transfers on Ethereum and Base chains. Filter by token and wallet address to track money movement across the blockchain.",
+  "requestFramePermissions": []
+}
